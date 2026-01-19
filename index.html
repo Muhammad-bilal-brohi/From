@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="saylani logo.png" alt="">
+    <h1 align="center">Saylani Online Academy</h1>
+
+    <form action="./new.html">
+    <table  cellspacing="5" cellpadding="8">
+           <tr>
+            <td colspan="2"><H3>Student Registration Form</H3></td>
+           <td></td>
+        </tr>
+        <tr>
+            <td><label for="">Name:</label></td>
+            <td><input type="text" minlength="3" maxlength="20" required class="txt" placeholder="Enter your Name"></td>
+        </tr>
+        <tr>
+            <td><label for="">Father Name:</label></td>
+            <td><input type="text"class="txt" minlength="3" maxlength="20" required placeholder="Enter Your Father Name"></td>
+        </tr>
+        <tr>
+            <td><label for="">Password</label></td>
+            <td><input class="txt" required type="password"></td>
+        </tr>
+        <tr>
+            <td><label for="">Address:</label></td>
+            <td><input class="txt" required type="text" placeholder="Enter Your Address"></td>
+        </tr>
+        <tr>
+            <td><label for="">Gender</label></td>
+            <td><input type="radio" required id="Male" name="gender"><label for="Male">Male</label> <input type="radio" id="Female" required name="gender"> <label for="Female" >Female</label></td>
+        </tr>
+        <tr>
+            <td><label for="">Languag:</label></td>
+            <td><input type="checkbox" >English <input type="checkbox" >Urdu <input type="checkbox" >Arabic
+            <input type="checkbox">Chinese</td>
+        </tr>
+        <tr>
+            <td><label for="">Date Of Birth</label></td>
+            <td><input type="date" required></td>
+        </tr>
+          <tr>
+            <td><label for="">Email:</label></td>
+            <td><input class="txt" required type="email" placeholder="Enter Your Email"></td>
+        </tr>
+        <tr>
+            <td><label for="">Contant No:</label></td>
+            <td><input class="txt" required type="tel" placeholder="Enter Your Contact No"></td>
+        </tr>
+        <tr>
+            <td><label for="">City</label></td>
+            <td><Select>
+                <option value="" disabled selected>Select City</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Multan">Multan</option></Select></td>
+        </tr>
+        <tr>
+            <td><label for="">File Upload:</label></td>
+            <td><input type="file"> <input type="button" value="Upload"></td>
+        </tr>
+     
+        <tr>
+            <td colspan="2" align="center"><input  type="submit"></td>
+            <td></td>
+        </tr>
+      
+    </table>
+    </form>
+</body>
+</html>

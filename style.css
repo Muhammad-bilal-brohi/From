@@ -1,0 +1,30 @@
+img{
+   margin-left: 290px;
+   
+}
+table{
+    background-color: gainsboro;
+    /* align-items: ;
+    padding: 5px;
+    margin-left: 290px; */
+    margin: auto;
+}
+.txt{
+    width: 85%;
+    height: 20px;
+}
+.container{
+   height: 800px;
+   width: 60%;
+   margin: 60px auto;
+}
+.container img{
+    width: 50%;
+    margin-left: 200px;
+}
+.container h1{
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
